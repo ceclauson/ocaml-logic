@@ -1,0 +1,6 @@
+# dune init proj ocaml-logic
+# OCAMLPARAM: unset
+# Shared cache: enabled-except-user-rules
+# Shared cache location: /home/ceclauson/.cache/dune/db
+# Workspace root: /home/ceclauson/ocaml-logic
+# Auto-detected concurrency: 24
